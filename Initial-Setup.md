@@ -1,6 +1,6 @@
 If you're thinking about setting up Contactbook for yourself, for whatever purpose, following this document should guide you through the process.
 
-# Stack
+## Stack
 The stack that Contactbook is developed on is as follows.
 
 - Ubuntu 14.04
@@ -10,7 +10,7 @@ The stack that Contactbook is developed on is as follows.
 
 It is likely that Contactbook will run on other versions of many of these dependencies. However, the list above is the official development stack and comprises the supported versions of each application.
 
-# Setup
+## Setup
 Assuming that you have all of the above programs installed (if not, you will need to refer to their installation guides), then the following commands should set Contactbook up.
 
     git clone https://github.com/ArtOfCode-/contactbook
