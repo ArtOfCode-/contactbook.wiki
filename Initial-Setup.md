@@ -23,3 +23,13 @@ You should now have everything required to run the application. Run:
     rails s
 
 to start the application. You can specify any port or binding that Rails will accept; Contactbook is not specific to one combination.
+
+## Administration
+To effectively run the application for multiple clients, it is important to have an administrator account to resolve any issues. Most issues that come up can also be resolved through direct database access; however, using the administration tools provided on-site is less error-prone and much safer for the rest of the data. 
+
+Creating an administrator account should be done by someone who has experience with command-line tools and SQL. To create an administrator account:
+
+- Sign up as usual. Navigate to `http://example.com/sign-up`, where `example.com` is the domain and port that your server is running on. Create an account using the form there.
+- Log in to the database. Using a system console in the Contactbook root directory, run `rails dbconsole`. This will give you a database prompt, from which you can run queries.
+- Find the account you just created. Run `select id from users where username = '<username>';`, replacing `<username>` with the username you used at signup. This will provide you with the account ID.
+- Run `update users set is_admin = 't' where id = <id>;`, replacing `<id>` with the ID you found in the previous step. This upgrades the account identified by that ID to an administrator account.
