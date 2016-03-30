@@ -1,4 +1,4 @@
-<sup>This is a general user document. If you're looking for a more technical outlook on security in Contactbook, visit Security Technologies.</sup>
+<sup>This is a general user document. If you're looking for a more technical outlook on security in Contactbook, visit [Security Technologies](https://github.com/ArtOfCode-/contactbook/wiki/Security-Technologies).</sup>
 
 Contactbook is intended to be a reasonably secure application.
 
