@@ -9,6 +9,8 @@ Contactbook is a web app designed to securely store contact details so that they
 ## Administrator Documentation
 - **[Initial Setup](https://github.com/ArtOfCode-/contactbook/wiki/Initial-Setup)**  
   Covering: how to set up Contactbook from scratch
+- **[Administration Tools](https://github.com/ArtOfCode-/contactbook/wiki/Administration-Tools)**  
+  Covering: the tools available to administrators and their capabilities
 
 ## Technical Documentation
 - **[Security Technologies](https://github.com/ArtOfCode-/contactbook/wiki/Security-Technologies)**  
