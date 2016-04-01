@@ -33,3 +33,8 @@ Creating an administrator account should be done by someone who has experience w
 - Log in to the database. Using a system console in the Contactbook root directory, run `rails dbconsole`. This will give you a database prompt, from which you can run queries.
 - Find the account you just created. Run `select id from users where username = '<username>';`, replacing `<username>` with the username you used at signup. This will provide you with the account ID.
 - Run `update users set is_admin = 't' where id = <id>;`, replacing `<id>` with the ID you found in the previous step. This upgrades the account identified by that ID to an administrator account.
+
+## Security Setup
+**Contactbook is not secure unless you have an SSL certificate!**
+
+To ensure that Contactbook does not leak important private user information, you *must* have a valid, modern SSL certificate that protects *all* connections. You should also ensure that any HTTP connection is *immediately* upgraded to HTTPS.
